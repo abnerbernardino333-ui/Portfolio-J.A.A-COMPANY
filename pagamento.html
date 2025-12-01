@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pagamento — J.A.A COMPANY</title>
+  <link rel="stylesheet" href="css/pagamento.css">
+</head>
+<body>
+
+  <!-- LETRAS GIGANTES VERTICAIS -->
+  <div class="bg-logo-left">J.A.A</div>
+  <div class="bg-logo-right">COMPANY</div>
+
+  <header class="topo-dark">
+    <h1 class="titulo-pagamento">Finalizar Compra</h1>
+  </header>
+
+  <main class="container-pag">
+    <!-- ENTREGA -->
+    <section class="box">
+      <h2>Entrega</h2>
+      <div class="btn-group">
+        <button class="entrega-btn" data-opt="casa">Entrega</button>
+        <button class="entrega-btn" data-opt="loja">Retirar na Loja</button>
+      </div>
+
+      <!-- ENDEREÇO CLIENTE -->
+      <div id="end-cliente" class="hidden box-sub">
+        <label>CEP
+          <input id="cep" type="text" placeholder="00000000 (apenas números)">
+        </label>
+        <label>Rua<input id="rua" type="text"></label>
+        <label>Número<input id="numero" type="text"></label>
+        <label>Bairro<input id="bairro" type="text"></label>
+        <label>Cidade<input id="cidade" type="text"></label>
+        <label>Estado<input id="estado" type="text"></label>
+
+        <!-- ENTREGA RÁPIDA (estilizada) -->
+        <div class="entrega-rapida-box">
+          <input id="entrega-rapida" type="checkbox">
+          <div>
+            <label for="entrega-rapida" style="cursor:pointer">🚀 Entrega Rápida <strong>(+R$10,00)</strong></label>
+            <p class="sub">Receba em até 1–3 horas (quando disponível)</p>
+          </div>
+        </div>
+
+        <!-- mostra resultado do frete automático -->
+        <div id="frete-info" class="box-sub" style="margin-top:12px;display:none">
+          <strong>Frete estimado:</strong>
+          <div id="frete-valor">R$ 0,00</div>
+          <div id="frete-prazo" style="font-size:13px;color:#999;margin-top:6px"></div>
+        </div>
+      </div>
+
+      <!-- ENDEREÇO LOJA -->
+      <div id="end-loja" class="hidden box-sub">
+        <h3>Endereço da Loja</h3>
+        <p>Rua Oriente, 391 — São Paulo, SP</p>
+      </div>
+    </section>
+
+    <!-- PAGAMENTO -->
+    <section class="box">
+      <h2>Pagamento</h2>
+      <div class="btn-group">
+        <button class="pag-btn" data-opt="pix">PIX</button>
+        <button class="pag-btn" data-opt="cartao">Cartão</button>
+      </div>
+
+      <!-- PIX -->
+      <div id="pag-pix" class="hidden box-sub">
+        <h3>PIX</h3>
+        <p>Escaneie o QR Code</p>
+        <img src="imagens/qrcode.png" class="qrcode-img" alt="QR Code PIX">
+
+      </div>
+
+      <!-- CARTÃO -->
+      <div id="pag-cartao" class="hidden box-sub">
+        <h3>Cartão</h3>
+        <label>Número<input type="text" placeholder="0000 0000 0000 0000"></label>
+        <label>Validade<input type="text" placeholder="MM/AA"></label>
+        <label>CVV<input type="text" placeholder="000"></label>
+        <label>Parcelas
+          <select id="parcelas">
+            <option value="1">1x sem juros</option>
+            <option value="2">2x sem juros</option>
+            <option value="3">3x sem juros</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <!-- RESUMO -->
+    <section class="box" id="resumo-pagamento">
+      <h2>Resumo</h2>
+
+      <!-- campo cupom manual (opcional) -->
+      <div class="box-sub" style="margin-bottom:12px;">
+        <label>Adicionar Cupom:
+          <input type="text" id="input-cupom" placeholder="Digite seu cupom">
+        </label>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <button id="aplicar-cupom" class="cupom-btn">Aplicar Cupom</button>
+          <button id="remover-cupom" class="cupom-btn" style="background:#333;color:#fff">Remover Cupom</button>
+        </div>
+        <p id="msg-cupom" style="margin-top:8px;color:#7fd1ff"></p>
+      </div>
+
+      <p id="info-cupom">Nenhum cupom aplicado</p>
+      <p id="total-final">Total: R$ 0,00</p>
+      <p id="valor-parcela"></p>
+    </section>
+
+    <!-- MINI LISTA DO CARRINHO -->
+    <section class="box">
+      <h2>Itens do Carrinho</h2>
+      <ul id="mini-lista"></ul>
+      <button id="limpar-carrinho" class="btn-danger">Limpar Carrinho</button>
+    </section>
+
+    <div style="max-width:640px;margin:16px auto 60px;">
+      <button id="finalizar-pedido" class="btn-finalizar">Finalizar Pedido</button>
+    </div>
+  </main>
+
+  <!-- LOADING (overlay) -->
+  <div id="loading" class="loading hidden" aria-hidden="true">
+    <div class="spinner" role="status" aria-label="Processando pedido"></div>
+    <p class="loading-text">Processando pedido…</p>
+  </div>
+
+  <!-- POPUP SUCESSO -->
+  <div id="popup-sucesso" class="popup hidden" aria-hidden="true">
+    <div class="popup-box">
+      <h2>🎉 Compra Concluída!</h2>
+      <p id="popup-msg">Seu pedido foi finalizado com sucesso.</p>
+      <button id="popup-ok" class="popup-ok">OK</button>
+    </div>
+  </div>
+
+  <script src="js/pagamento.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+/* =============================== */
+/* BASE / GERAL */
+/* =============================== */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+.hidden { display: none !important; }
+
+/* Letras verticais */
+.bg-logo-left, .bg-logo-right {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 120px;
+  font-weight: 900;
+  color: rgba(0,0,0,0.05);
+  z-index: 1;
+  pointer-events: none;
+}
+.bg-logo-left { left: 10px; }
+.bg-logo-right { right: 10px; }
+
+/* =============================== */
+/* HEADER */
+/* =============================== */
+.topo-dark {
+  background: #111;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+}
+.titulo-pagamento {
+  margin: 0;
+  font-size: 26px;
+}
+
+/* =============================== */
+/* CONTAINER CENTRAL */
+/* =============================== */
+
+.container-pag {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 3; /* sobe tudo evitando sobreposição do popup */
+}
+
+/* =============================== */
+/* BOX / CARD */
+/* =============================== */
+
+.box {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+}
+.box h2 {
+  margin-top: 0;
+  font-size: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+/* Subbox */
+.box-sub {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f7f7f7;
+  border-radius: 10px;
+}
+
+/* =============================== */
+/* BOTÕES */
+/* =============================== */
+
+.btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.entrega-btn,
+.pag-btn,
+.cupom-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.entrega-btn:hover,
+.pag-btn:hover,
+.cupom-btn:hover {
+  background: #0078d7;
+  color: #fff;
+}
+
+.selected {
+  background: #0078d7 !important;
+  color: #fff !important;
+}
+
+/* =============================== */
+/* INPUTS */
+/* =============================== */
+
+label { 
+  display: block; 
+  margin-bottom: 8px; 
+  font-weight: 500; 
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 4px;
+}
+
+/* =============================== */
+/* ENTREGA RÁPIDA (REESTILIZADA) */
+/* =============================== */
+
+.entrega-rapida-box {
+  margin-top: 10px;
+  background: linear-gradient(135deg, #e8f3ff, #f3f9ff);
+  border-left: 4px solid #0078d7;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.entrega-rapida-box label {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.entrega-rapida-box .sub {
+  font-size: 12px;
+  color: #444;
+  margin: 0;
+}
+
+.entrega-rapida-box::after {
+  content: "🚀";
+  font-size: 22px;
+  position: absolute;
+  right: 12px;
+  top: 12px;
+}
+
+/* =============================== */
+/* LISTA CARRINHO */
+/* =============================== */
+
+#mini-lista li {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  background: #f7f7f7;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+#mini-lista img {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.btn-danger {
+  background: #d9534f;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+/* =============================== */
+/* BOTÃO FINALIZAR */
+/* =============================== */
+
+.btn-finalizar {
+  width: 100%;
+  padding: 15px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-finalizar:hover {
+  background: #0078d7;
+}
+
+/* =============================== */
+/* POPUP FINAL */
+/* =============================== */
+
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* AGORA FICA SEMPRE POR CIMA */
+}
+
+.popup.hidden { display: none; }
+
+.popup-box {
+  background: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  max-width: 360px;
+  text-align: center;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.15);
+}
+
+.popup-ok {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #0078d7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* =============================== */
+/* LOADING */
+/* =============================== */
+
+.loading-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(255,255,255,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+}
+
+.loading-overlay.hidden {
+  display: none;
+}
+
+.loader {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 6px solid #0078d7;
+  border-top-color: transparent;
+  animation: spin .8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* =============================== */
+/* BOX DE CUPOM */
+/* =============================== */
+
+.cupom-area {
+  margin-top: 12px;
+  padding: 14px;
+  background: #f3f3f3;
+  border-radius: 12px;
+}
+
+.cupom-area input {
+  border: 1px solid #999;
+}
+
+.cupom-area button {
+  width: 100%;
+  margin-top: 8px;
+  background: #0078d7;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cupom-area button:hover {
+  background: #005bb5;
+}
+.qrcode-img {
+  width: 260px;      /* tamanho ideal */
+  max-width: 90%;    /* nunca ultrapassa a tela */
+  height: auto;      /* mantém proporção */
+  display: block;
+  margin: 20px auto; /* centralizado */
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.10);
+}
+

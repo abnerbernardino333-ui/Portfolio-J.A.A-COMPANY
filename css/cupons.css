@@ -1,0 +1,179 @@
+/* Fundo e layout geral */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+/* Logo vertical */
+.bg-logo-left, .bg-logo-right {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 120px;
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.05);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.bg-logo-left { left: 10px; }
+.bg-logo-right { right: 10px; }
+
+/* Header */
+.topo {
+  display: flex;
+  align-items: center;
+  padding: 12px 24px;
+  background: #f5f2f2;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  z-index: 5;
+}
+
+.logo-img {
+  height: 48px;
+  margin-right: 12px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #070606;
+}
+
+/* HOME substituindo o Carrinho */
+.home-link {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+  cursor: pointer;
+  z-index: 99999;
+  transition: 0.2s ease;
+  user-select: none;
+}
+
+.home-link:hover {
+  transform: scale(1.06);
+  background: #f0f0f0;
+}
+
+.home-link:active {
+  transform: scale(0.92);
+  background: #e7e7e7;
+}
+
+/* Container de cupons */
+.container-cupons {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.lista-cupons {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+
+/* Estilo dos cupons */
+.lista-cupons li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  cursor: pointer;
+}
+
+.lista-cupons li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  background: #f0f8ff;
+}
+
+.lista-cupons li.aplicado {
+  border: 2px solid #0078d7;
+  background: #e6f2ff;
+}
+
+.lista-cupons li span:first-child {
+  font-weight: 600;
+  color: #333;
+}
+
+.lista-cupons li span:last-child {
+  font-weight: 700;
+  color: #0078d7;
+}
+/* Popup de cupom aplicado */
+.cupom-popup {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+  z-index: 999999;
+}
+
+.cupom-popup.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  animation: popupScale 0.3s ease forwards;
+}
+
+@keyframes popupScale {
+  0%   { transform: scale(0.6); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.checkmark {
+  font-size: 56px;
+  color: #2ecc71;
+  font-weight: 900;
+  margin-bottom: 8px;
+  animation: checkPop 0.35s ease;
+}
+
+@keyframes checkPop {
+  0% { transform: scale(0); }
+  70% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+
+.popup-content p {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #222;
+}
+

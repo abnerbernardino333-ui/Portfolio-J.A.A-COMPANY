@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>J.A.A COMPANY</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- LETRAS GIGANTES VERTICAIS -->
+  <div class="bg-logo-left">J.A.A</div>
+  <div class="bg-logo-right">COMPANY</div>
+
+  <header class="topo">
+    <div class="topo-left">
+      <img src="imagens/logo.png" class="logo-img" alt="Logo">
+    </div>
+    <h1 class="logo">J.A.A COMPANY</h1>
+
+    <!-- Botão Carrinho -->
+    <button id="btn-carrinho" class="icone-carrinho" aria-label="Abrir carrinho">
+      🛒 <span id="contador-carrinho">0</span>
+    </button>
+  </header>
+
+  <!-- BARRA DE BOTÕES -->
+  <div class="barra-botoes">
+    <button class="btn-barra" onclick="window.location.href='acompanhe.html'">Acompanhe seu Pedido</button>
+    <button class="btn-barra" onclick="window.location.href='cupons.html'">Cupons de Desconto</button>
+  </div>
+
+  <main class="produtos-container">
+    <!-- PRODUTOS -->
+    <article class="produto" data-id="1" data-nome="Camouflage shorts" data-preco="120.00" data-img="imagens/bermuda.png">
+      <div class="thumb"><img src="imagens/bermuda desert.png" alt="produto 1"></div>
+      <h3 class="prod-nome">Camouflage shorts</h3>
+      <p class="preco">R$ 120,00</p>
+      <select class="select-tamanho"><option value="">Tamanho</option><option>G</option><option>GG</option></select>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="2" data-nome="Camisa Gray" data-preco="69.90" data-img="imagens/gray.png">
+      <div class="thumb"><img src="imagens/gray.png" alt="produto 2"></div>
+      <h3 class="prod-nome">Camisa Gray</h3>
+      <p class="preco">R$ 69,90</p>
+      <select class="select-tamanho"><option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option></select>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="3" data-nome="Regata americana" data-preco="79.00" data-img="imagens/foto2.png">
+      <div class="thumb"><img src="imagens/foto2.png" alt="produto 3"></div>
+      <h3 class="prod-nome">Regata americana</h3>
+      <p class="preco">R$ 79,00</p>
+      <select class="select-tamanho"><option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option></select>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="4" data-nome="Argola cravejada" data-preco="69.00" data-img="imagens/argola.png">
+      <div class="thumb"><img src="imagens/argola.png" alt="produto 4"></div>
+      <h3 class="prod-nome">Argola cravejada</h3>
+      <p class="preco">R$ 69,00</p>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="5" data-nome="Brasil track suit" data-preco="399.00" data-img="imagens/brasil.png">
+      <div class="thumb"><img src="imagens/brasil track suit.png" alt="Produto 5"></div>
+      <h3 class="prod-nome">Brasil track suit</h3>
+      <p class="preco">R$ 399,00</p>
+      <select class="select-tamanho"><option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option></select>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="6" data-nome="Kit Gold Ice" data-preco="89.00" data-img="imagens/gold ice.png">
+      <div class="thumb"><img src="imagens/gold ice.png" alt="Produto 6"></div>
+      <h3 class="prod-nome">Kit Gold Ice</h3>
+      <p class="preco">R$ 89,00</p>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="7" data-nome="Conjunto C'star" data-preco="299.00" data-img="imagens/conjunto.jpg">
+      <div class="thumb"><img src="imagens/conjunto.jpg" alt=""></div>
+      <h3 class="prod-nome">Conjunto C'star</h3>
+      <p class="preco">R$ 299,00</p>
+      <select class="select-tamanho"><option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option></select>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="8" data-nome="Camouflage pants" data-preco="199.00" data-img="imagens/traviscalça.png">
+      <div class="thumb"><img src="imagens/traviscalça.png" alt="Produto 8"></div>
+      <h3 class="prod-nome">Camouflage pants</h3>
+      <p class="preco">R$ 199,00</p>
+      <select class="select-tamanho"><option value="">Tamanho</option><option>G</option><option>GG</option></select>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+
+    <article class="produto" data-id="9" data-nome="Polo Gucci" data-preco="100.00" data-img="imagens/pologucci.png">
+      <div class="thumb"><img src="imagens/pologucci.png" alt="Produto 9"></div>
+      <h3 class="prod-nome">Polo Gucci</h3>
+      <p class="preco">R$ 100,00</p>
+      <select class="select-tamanho"><option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option></select>
+      <button class="btn-carrinho">Adicionar ao Carrinho</button>
+    </article>
+  </main>
+
+  <!-- POPUP (Modal) DO CARRINHO -->
+  <div id="cart-modal" class="popup hidden" aria-hidden="true">
+    <div class="popup-box cart-box" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+        <h2 id="cart-title">Seu Carrinho</h2>
+        <button id="close-cart" class="btn-x" aria-label="Fechar carrinho">✕</button>
+      </div>
+
+      <div style="margin-top:12px">
+        <ul id="cart-items" class="lista-mini"></ul>
+      </div>
+
+      <div style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <p>Total: <strong id="cart-total">R$ 0,00</strong></p>
+        <div style="display:flex;gap:8px">
+          <button id="clear-cart" class="btn-danger">Limpar</button>
+          <button id="go-to-payment" class="btn-finalizar">Ir para pagamento</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

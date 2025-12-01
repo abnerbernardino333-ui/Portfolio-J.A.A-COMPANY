@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  background: #0d0c0c;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Letras verticais */
+.bg-logo-left,
+.bg-logo-right {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 140px;
+  font-weight: bold;
+  color: #766969;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.bg-logo-left { left: 0; }
+.bg-logo-right { right: 0; }
+
+/* Cabeçalho */
+.topo {
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Botão HOME */
+.home-btn {
+  position: absolute;
+  right: 20px;
+  top: 25px;
+  font-size: 22px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: 0.2s;
+}
+
+.home-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.7;
+}
+
+/* Container principal */
+.acomp-container {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* Lado esquerdo */
+.pedido-info {
+  width: 45%;
+}
+
+.pedido-info h2 {
+  font-size: 26px;
+}
+
+.info-box {
+  background: #181818;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 14px;
+}
+
+.info-box ul {
+  padding-left: 20px;
+}
+
+/* Lado direito: status */
+.status-container {
+  width: 55%;
+}
+
+.status-container h2 {
+  font-size: 26px;
+}
+
+.progress {
+  margin-top: 20px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 3px solid #555;
+  background: #2a2a2a;
+}
+
+.circle.active {
+  border-color: #0f0;
+  background: #0f0;
+}
+
+.bar {
+  width: 4px;
+  height: 40px;
+  background: #333;
+  margin: 0 8px;
+}
+
+.bar.active {
+  background: #0f0;
+}
+
+#tempo-estimado {
+  font-size: 18px;
+  margin-top: 4px;
+}

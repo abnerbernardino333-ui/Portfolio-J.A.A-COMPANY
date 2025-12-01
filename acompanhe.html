@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acompanhamento do Pedido — J.A.A COMPANY</title>
+  <link rel="stylesheet" href="css/acompanhe.css">
+</head>
+<body>
+
+  <!-- Letras verticais -->
+  <div class="bg-logo-left">J.A.A</div>
+  <div class="bg-logo-right">COMPANY</div>
+
+  <header class="topo">
+    <h1 class="logo">J.A.A COMPANY</h1>
+
+    <!-- BOTÃO HOME -->
+    <span class="home-btn" onclick="window.location.href='index.html'">HOME</span>
+  </header>
+
+  <main class="acomp-container">
+
+    <!-- LADO ESQUERDO: Dados do pedido -->
+    <section class="pedido-info">
+      <h2>Resumo do Pedido</h2>
+
+      <div class="info-box">
+        <h3>📍 Endereço de Entrega</h3>
+        <p id="endereco-cliente">Carregando...</p>
+      </div>
+
+      <div class="info-box">
+        <h3>📦 Itens</h3>
+        <ul id="lista-itens"></ul>
+      </div>
+
+      <div class="info-box">
+        <h3>💵 Total</h3>
+        <p id="total-pedido">Carregando...</p>
+      </div>
+    </section>
+
+    <!-- LADO DIREITO: Status -->
+    <section class="status-container">
+      <h2>Status do Pedido</h2>
+
+      <div class="progress" id="progress-area">
+
+        <div class="step">
+          <span class="circle active"></span>
+          <p>Pedido Recebido</p>
+        </div>
+
+        <div class="bar"></div>
+
+        <div class="step">
+          <span class="circle"></span>
+          <p>Pagamento Aprovado</p>
+        </div>
+
+        <div class="bar"></div>
+
+        <div class="step">
+          <span class="circle"></span>
+          <p>Pedido Separado</p>
+        </div>
+
+        <div class="bar"></div>
+
+        <div class="step">
+          <span class="circle"></span>
+          <p>Pedido Enviado</p>
+        </div>
+
+        <div class="bar"></div>
+
+        <div class="step">
+          <span class="circle"></span>
+          <p>Chegando</p>
+        </div>
+
+        <div class="bar"></div>
+
+        <div class="step">
+          <span class="circle"></span>
+          <p>Entregue</p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="js/acompanhe.js"></script>
+</body>
+</html>
